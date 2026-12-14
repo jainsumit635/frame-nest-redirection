@@ -1,0 +1,23 @@
+<svg viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Rounded Card Background -->
+  <rect width="512" height="512" rx="128" fill="#FAF9F6"/>
+  
+  <!-- Frame Brackets -->
+  <!-- Top-Left Bracket (Charcoal) -->
+  <path d="M 130 190 L 130 148 C 130 136 138 128 150 128 L 192 128" stroke="#23272E" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/>
+  
+  <!-- Top-Right Bracket (Gold Accent) -->
+  <path d="M 320 128 L 362 128 C 374 128 382 136 382 148 L 382 190" stroke="#C29B68" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/>
+  
+  <!-- Bottom-Right Bracket (Charcoal) -->
+  <path d="M 382 322 L 382 364 C 382 376 374 384 362 384 L 320 384" stroke="#23272E" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/>
+  
+  <!-- Bottom-Left Bracket (Charcoal) -->
+  <path d="M 192 384 L 150 384 C 138 384 130 376 130 364 L 130 322" stroke="#23272E" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/>
+  
+  <!-- Center Serif 'F' -->
+  <text x="256" y="325" text-anchor="middle" fill="#23272E" font-family="'Cormorant Garamond', 'Playfair Display', 'Georgia', serif" font-size="240" font-weight="500">F</text>
+  
+  <!-- Bottom Wordmark -->
+  <text x="256" y="445" text-anchor="middle" fill="#23272E" font-family="'Plus Jakarta Sans', sans-serif" font-size="34" font-weight="600" letter-spacing="0.32em">FRAMENEST</text>
+</svg>
