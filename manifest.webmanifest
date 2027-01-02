@@ -1,0 +1,31 @@
+{
+  "name": "FrameNest",
+  "short_name": "FrameNest",
+  "description": "High Performance Self-Hosted Media Platform & Creator Hub",
+  "start_url": "/frame-nest-redirection/",
+  "scope": "/frame-nest-redirection/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#121210",
+  "theme_color": "#121210",
+  "icons": [
+    {
+      "src": "/frame-nest-redirection/pwa-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/frame-nest-redirection/pwa-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/frame-nest-redirection/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
